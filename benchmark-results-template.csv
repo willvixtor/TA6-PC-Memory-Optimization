@@ -1,0 +1,1 @@
+run_id,hardware,gpu_driver,os_build,api,topology,resolution,settings,scene_or_path,duration_s,avg_fps,low_1_percent_ms,p50_ms,p95_ms,p99_ms,stutter_count,local_budget_mb,local_usage_mb,nonlocal_budget_mb,nonlocal_usage_mb,upload_mb,eviction_count,mip_changes,notes
